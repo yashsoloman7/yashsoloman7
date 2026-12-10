@@ -16,14 +16,14 @@
 
 ## 🐍 What I'm Learning Now
 
-I'm currently learning **Python scripting** and exploring how scripts can automate tasks and support digital forensic work. I'm also building my knowledge of **forensic tools, auditing, and information security** through my master's program.
+I'm currently developing my **Python scripting** skills, with a focus on writing scripts that can support security analysis and digital forensic workflows.
 
-```python
- 관심 = ["Python scripting", "Digital forensics", "Information security"]
-for topic in 관심:
-    print(f"Learning: {topic}")
-```
+### 🔍 Tools I've Worked With
 
+**Digital forensics:** Volatility · Registry Explorer · Andriller · FTK Imager  
+**Network analysis & security:** Wireshark · Nmap · Snort · Wazuh
+
+I'm continuing to explore additional tools and strengthen my practical skills in **forensic investigation, network monitoring, and security auditing**.
 ## 🎓 Education
 
 **M.Sc. Digital Forensics and Information Security**  
